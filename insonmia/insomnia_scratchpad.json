@@ -1,0 +1,442 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-11-30T17:40:00.000Z",
+  "__export_source": "insomnia.desktop.app:v13.2.0",
+  "resources": [
+    {
+      "_id": "wrk_scratchpad_1",
+      "_type": "workspace",
+      "parentId": null,
+      "name": "Scratch Pad",
+      "description": "",
+      "scope": "collection"
+    },
+    {
+      "_id": "fld_animal",
+      "_type": "request_group",
+      "parentId": "wrk_scratchpad_1",
+      "name": "Animal",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -4000,
+      "created": 1764500000000,
+      "modified": 1764500000000
+    },
+    {
+      "_id": "fld_cliente",
+      "_type": "request_group",
+      "parentId": "wrk_scratchpad_1",
+      "name": "Cliente",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -3000,
+      "created": 1764500000000,
+      "modified": 1764500000000
+    },
+    {
+      "_id": "fld_endereco",
+      "_type": "request_group",
+      "parentId": "wrk_scratchpad_1",
+      "name": "Endereco",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -2000,
+      "created": 1764500000000,
+      "modified": 1764500000000
+    },
+    {
+      "_id": "fld_agenda",
+      "_type": "request_group",
+      "parentId": "wrk_scratchpad_1",
+      "name": "agenda",
+      "description": "",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1000,
+      "created": 1764500000000,
+      "modified": 1764500000000
+    },
+    {
+      "_id": "req_animal_post",
+      "_type": "request",
+      "parentId": "fld_animal",
+      "name": "CadastrarAnimal",
+      "description": "",
+      "method": "POST",
+      "url": "http://localhost:8087/animal",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -4000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nome\": \"Morgana\",\n  \"sobrenome\": \"\",\n  \"genero\": \"feminino\",\n  \"rg\": \"\",\n  \"peso\": \"0.7\",\n  \"raca\": \"SRD\",\n  \"dataNascimento\": \"2026-08-30\",\n  \"idCliente\": 2\n}"
+      }
+    },
+    {
+      "_id": "req_animal_del",
+      "_type": "request",
+      "parentId": "fld_animal",
+      "name": "RemoverAnimal",
+      "description": "",
+      "method": "DELETE",
+      "url": "http://localhost:8087/animal/1",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -3000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {}
+    },
+    {
+      "_id": "req_animal_put",
+      "_type": "request",
+      "parentId": "fld_animal",
+      "name": "AlterarAnimal",
+      "description": "",
+      "method": "PUT",
+      "url": "http://localhost:8087/animal",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -2000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id\": 1,\n  \"nome\": \"Morgana\",\n  \"sobrenome\": \"\",\n  \"genero\": \"feminino\",\n  \"rg\": \"\",\n  \"peso\": \"0.7\",\n  \"raca\": \"SRD Felino\",\n  \"dataNascimento\": \"2026-08-30\",\n  \"idCliente\": 2\n}"
+      }
+    },
+    {
+      "_id": "req_animal_get",
+      "_type": "request",
+      "parentId": "fld_animal",
+      "name": "ListarAnimal",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8087/animal",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -1000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {}
+    },
+    {
+      "_id": "req_cli_put",
+      "_type": "request",
+      "parentId": "fld_cliente",
+      "name": "AlteraCliente",
+      "description": "",
+      "method": "PUT",
+      "url": "http://localhost:8087/cliente",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -4000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id\": 1,\n  \"nome\": \"Gabriel\",\n  \"sobrenome\": \"JACÓ\",\n  \"cpf\": \"123.456.789-98\",\n  \"contato\": \"35999366\",\n  \"genero\": \"Masculino\",\n  \"dataNascimento\": \"2000-11-21\",\n  \"idEndereco\": 2\n}"
+      }
+    },
+    {
+      "_id": "req_cli_del",
+      "_type": "request",
+      "parentId": "fld_cliente",
+      "name": "RemoverCliente",
+      "description": "",
+      "method": "DELETE",
+      "url": "http://localhost:8087/cliente/1",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -3000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {}
+    },
+    {
+      "_id": "req_cli_get",
+      "_type": "request",
+      "parentId": "fld_cliente",
+      "name": "ListarCliente",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8087/cliente",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -2000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {}
+    },
+    {
+      "_id": "req_cli_post",
+      "_type": "request",
+      "parentId": "fld_cliente",
+      "name": "CadastrarCliente",
+      "description": "",
+      "method": "POST",
+      "url": "http://localhost:8087/cliente",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -1000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nome\": \"Gabriel\",\n  \"sobrenome\": \"Jacó\",\n  \"cpf\": \"123.456.789-98\",\n  \"contato\": \"35999366\",\n  \"genero\": \"Masculino\",\n  \"dataNascimento\": \"1981-11-21\",\n  \"idEndereco\": 2\n}"
+      }
+    },
+    {
+      "_id": "req_end_put",
+      "_type": "request",
+      "parentId": "fld_endereco",
+      "name": "AlterarEndereco",
+      "description": "",
+      "method": "PUT",
+      "url": "http://localhost:8085/endereco",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -4000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"id\": 1,\n  \"rua\": \"Rua Delfim Moreira\",\n  \"numero\": \"68\",\n  \"bairro\": \"Nossa Senhora de Fátima\",\n  \"cidade\": \"Nova Resende\",\n  \"estado\": \"Minas Geraris\"\n}"
+      }
+    },
+    {
+      "_id": "req_end_del",
+      "_type": "request",
+      "parentId": "fld_endereco",
+      "name": "RemoverEndereco",
+      "description": "",
+      "method": "DELETE",
+      "url": "http://localhost:8085/endereco/1",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -3000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {}
+    },
+    {
+      "_id": "req_end_get",
+      "_type": "request",
+      "parentId": "fld_endereco",
+      "name": "ListarEndereco",
+      "description": "",
+      "method": "GET",
+      "url": "http://localhost:8085/endereco",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -2000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {}
+    },
+    {
+      "_id": "req_end_post",
+      "_type": "request",
+      "parentId": "fld_endereco",
+      "name": "CadastrarEndereco",
+      "description": "",
+      "method": "POST",
+      "url": "http://localhost:8085/endereco",
+      "parameters": [],
+      "authentication": {},
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "name": "User-Agent",
+          "value": "insomnia/13.2.0"
+        }
+      ],
+      "metaSortKey": -1000,
+      "created": 1764500000000,
+      "modified": 1764500000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"rua\": \"Rua Getúlio Vargas\",\n  \"numero\": \"58\",\n  \"bairro\": \"Nossa Senhora das dores\",\n  \"cidade\": \"Campinas\",\n  \"estado\": \"São Paulo\"\n}"
+      }
+    }
+  ]
+}
